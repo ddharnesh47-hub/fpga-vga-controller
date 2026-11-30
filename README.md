@@ -2,7 +2,7 @@
 
 A VGA (Video Graphics Array) display controller written in Verilog for the Digilent Nexys A7-100T FPGA (Field-Programmable Gate Array) board. It generates a 640×480 @ 60 Hz video signal and draws a yellow square that bounces around a black screen. Built as a digital electronics subject project.
 
-**Status:** synthesis, implementation and bitstream generation complete in Vivado 2025.2. Not yet tested on the physical board and monitor.
+**Status:** working. Built in Vivado 2025.2 and tested on the Nexys A7-100T with a VGA monitor; the square's colour was also customised.
 
 ## How it works
 
